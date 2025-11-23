@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 4 - Day 1</title>
+</head>
+<body>
+
+
+
+
+    <h2>Exercise 1 Result:</h2>
+    <h2 id="result1"></h2>
+
+    <hr>
+
+    <h2>Exercise 2 Result:</h2>
+    <h2 id="result2"></h2>
+
+    <hr>
+
+    
+    <h2>Exercise 3 Result:</h2>
+    <h2 id="result3"></h2>
+
+
+    
+    
+    <script>
+        //Exercise 1
+        const numbers=[5,10,15,20];
+
+        let sum=0;
+        const sumNum= numbers.forEach(num => sum+=num);
+
+        console.log(`Sum: ${sum}`);
+
+        document.getElementById("result1").textContent = `Sum: ${sum}`;
+
+
+
+        //Exercise 2
+        const names=["Ali", "Sara", "Omar","Lina", "Mohammed"];
+
+        const longNames= names.filter(name => name.length>=4 );
+        
+        console.log(longNames);
+
+        document.getElementById("result2").textContent = JSON.stringify(longNames, null, 2);
+
+
+
+        //Exercise 3
+        let str= "hello world hello";
+
+        str = str.trim().replace(/\s+/g, " ");
+
+        const words = str.split(" ");
+
+
+        const countWords = {};
+
+        for (let word of words) {
+            
+            countWords[word]? countWords[word] += 1: countWords[word] = 1;
+        
+        }
+
+
+        console.log(countWords); 
+
+        document.getElementById("result3").textContent = JSON.stringify(countWords, null, 2);
+
+
+    </script>
+
+
+
+
+
+
+
+</body>
+</html>
